@@ -1,0 +1,131 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Radio Pirate"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://image.radioking.io/radios/497272/coverdefault/30163b69-418d-4455-bec5-178f430c2820.png"tvg-chno="100"group-title="📻 Radio Québécoise",Radio Pirate
+https://listen.radioking.com/radio/497272/stream/554380
+#EXTINF:-1 tvg-name="CHOI 981 Radio X"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/s12492/images/logod.png?t=1"tvg-chno="101"group-title="📻 Radio Québécoise",CHOI 981 Radio X
+http://stream2.radiox.com:80/choi.aac
+#EXTINF:-1 tvg-name="KYK 95.7 Radio X"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/s3056/images/logod.png"tvg-chno="102"group-title="📻 Radio Québécoise",KYK 95.7 Radio X
+https://24403.live.streamtheworld.com/CKYKFMAAC.aac
+#EXTINF:-1 tvg-name="98.5 fm (Montréal)"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/c5/Logo_985_saison_2021.png"tvg-chno="103"group-title="📻 Radio Québécoise",98.5 fm (Montréal)
+https://24503.live.streamtheworld.com/CHMPFMAAC.aac
+#EXTINF:-1 tvg-name="QUB radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://mytuner.global.ssl.fastly.net/media/tvos_radios/mktdmngxusha.png"tvg-chno="104"group-title="📻 Radio Québécoise",QUB radio
+http://playerservices.streamtheworld.com/api/livestream-redirect/QUB_RADIOAAC.aac
+#EXTINF:-1 tvg-name="BLVD 102.1"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://www.blvd.fm/img/logoBLVD.png"tvg-chno="110"group-title="📻 Radio Québécoise",BLVD 102.1
+https://streaming2.cfel.leclerccommunication.ca/proxy/cfel/cfel.mp3&1649787482
+#EXTINF:-1 tvg-name="CKOI 96.9"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-radiotime-logos.tunein.com/s24774d.png"tvg-chno="113"group-title="📻 Radio Québécoise",CKOI 96.9
+https://24443.live.streamtheworld.com/CKOIFMAAC.aac
+#EXTINF:-1 tvg-name="Hit Country 105.5 Saguenay"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://i.imgur.com/CMjpiOQ.png"tvg-chno="152"group-title="📻 Radio Québécoise",Hit Country 105.5 Saguenay
+http://stream.statsradio.com:8088/stream
+#EXTINF:-1 tvg-name="Québec Country Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="http://quebec-country.com/wp-content/uploads/2019/10/RQC2017-1-1024x683.jpg"tvg-chno="154"group-title="📻 Radio Québécoise",Québec Country Radio
+http://play.quebec-country.com/
+#EXTINF:-1 tvg-name="Truck Stop Quebec"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://www.truckstopquebec.com/wp-content/uploads/2013/10/tsq300x901.png"tvg-chno="156"group-title="📻 Radio Québécoise",Truck Stop Quebec
+http://canada1.reliastream.com:8052/live
+#EXTINF:-1 tvg-name="CKAJ 92.5 Saguenay"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://ckaj.org/wp-content/uploads/2023/04/Asset-1white.png"tvg-chno="157"group-title="📻 Radio Québécoise",CKAJ 92.5 Saguenay
+https://stream.statsradio.com/8060/stream
+#EXTINF:-1 tvg-name="iHeart 50s Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="600"group-title="📻 iHeart Radio",iHeart 50s Radio
+https://stream.revma.ihrhls.com/zc6882
+#EXTINF:-1 tvg-name="iHeart 60s Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="601"group-title="📻 iHeart Radio",iHeart 60s Radio
+http://stream.revma.ihrhls.com/zc6873/hls.m3u8
+#EXTINF:-1 tvg-name="iHeart 70s Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="602"group-title="📻 iHeart Radio",iHeart 70s Radio
+http://stream.revma.ihrhls.com/zc6843/hls.m3u8
+#EXTINF:-1 tvg-name="iHeart 80s Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="603"group-title="📻 iHeart Radio",iHeart 80s Radio
+http://stream.revma.ihrhls.com/zc5060/hls.m3u8
+#EXTINF:-1 tvg-name="iHeart 90s Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="604"group-title="📻 iHeart Radio",iHeart 90s Radio
+http://stream.revma.ihrhls.com/zc6834/hls.m3u8
+#EXTINF:-1 tvg-name="iHeart 2000s Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="605"group-title="📻 iHeart Radio",iHeart 2000s Radio
+http://stream.revma.ihrhls.com/zc6850/hls.m3u8
+#EXTINF:-1 tvg-name="iHeart 2010s Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="606"group-title="📻 iHeart Radio",iHeart 2010s Radio
+http://stream.revma.ihrhls.com/zc8478/hls.m3u8
+#EXTINF:-1 tvg-name="Big Classic Hits 70s-90s"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="608"group-title="📻 iHeart Radio",Big Classic Hits 70s-90s
+http://stream.revma.ihrhls.com/zc4455/hls.m3u8
+#EXTINF:-1 tvg-name="Lost 80s Hits"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="609"group-title="📻 iHeart Radio",Lost 80s Hits
+https://stream.revma.ihrhls.com/zc7934/hls.m3u8
+#EXTINF:-1 tvg-name="One Hit Wonder Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="610"group-title="📻 iHeart Radio",One Hit Wonder Radio
+http://stream.revma.ihrhls.com/zc6669/hls.m3u8
+#EXTINF:-1 tvg-name="The Classic Rock Channel"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="611"group-title="📻 iHeart Radio",The Classic Rock Channel
+http://stream.revma.ihrhls.com/zc4426/hls.m3u8
+#EXTINF:-1 tvg-name="Non Stop Rock"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="612"group-title="📻 iHeart Radio",Non Stop Rock
+http://stream.revma.ihrhls.com/zc4443/hls.m3u8
+#EXTINF:-1 tvg-name="Rock Nation's Top 20"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="613"group-title="📻 iHeart Radio",Rock Nation's Top 20
+http://stream.revma.ihrhls.com/zc4932/hls.m3u8
+#EXTINF:-1 tvg-name="NBC News Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="614"group-title="📻 iHeart Radio",NBC News Radio
+https://stream.revma.ihrhls.com/zc6043/hls.m3u8
+#EXTINF:-1 tvg-name="Kiss Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="615"group-title="📻 iHeart Radio",Kiss Radio
+http://stream.revma.ihrhls.com/zc7362/hls.m3u8
+#EXTINF:-1 tvg-name="Lite Rock"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="616"group-title="📻 iHeart Radio",Lite Rock
+http://stream.revma.ihrhls.com/zc6830/hls.m3u8
+#EXTINF:-1 tvg-name="Popcorn Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="617"group-title="📻 iHeart Radio",Popcorn Radio
+http://stream.revma.ihrhls.com/zc7445/hls.m3u8
+#EXTINF:-1 tvg-name="Real Fun Beach"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="618"group-title="📻 iHeart Radio",Real Fun Beach
+http://stream.revma.ihrhls.com/zc6221/hls.m3u8
+#EXTINF:-1 tvg-name="Rock Workout"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="619"group-title="📻 iHeart Radio",Rock Workout
+http://stream.revma.ihrhls.com/zc7800/hls.m3u8
+#EXTINF:-1 tvg-name="Slippery When Wet"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="620"group-title="📻 iHeart Radio",Slippery When Wet
+http://stream.revma.ihrhls.com/zc4858/hls.m3u8
+#EXTINF:-1 tvg-name="iHeartRadio Countdown"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="621"group-title="📻 iHeart Radio",iHeartRadio Countdown
+http://stream.revma.ihrhls.com/zc6455/hls.m3u8
+#EXTINF:-1 tvg-name="Gran Torino"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="622"group-title="📻 iHeart Radio",Gran Torino
+http://stream.revma.ihrhls.com/zc6803/hls.m3u8
+#EXTINF:-1 tvg-name="Gen X Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="623"group-title="📻 iHeart Radio",Gen X Radio
+http://stream.revma.ihrhls.com/zc5322/hls.m3u8
+#EXTINF:-1 tvg-name="Full Metal Jackie"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="624"group-title="📻 iHeart Radio",Full Metal Jackie
+http://stream.revma.ihrhls.com/zc6225/hls.m3u8
+#EXTINF:-1 tvg-name="Hit Nation"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="625"group-title="📻 iHeart Radio",Hit Nation
+http://stream.revma.ihrhls.com/zc4422/hls.m3u8
+#EXTINF:-1 tvg-name="Hit Nation Top 20"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="626"group-title="📻 iHeart Radio",Hit Nation Top 20
+http://stream.revma.ihrhls.com/zc4878/hls.m3u8
+#EXTINF:-1 tvg-name="Hit Nation Junior"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="627"group-title="📻 iHeart Radio",Hit Nation Junior
+https://stream.revma.ihrhls.com/zc6395/hls.m3u8
+#EXTINF:-1 tvg-name="Radio Disney (Geo-USA)"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="628"group-title="📻 iHeart Radio",Radio Disney (Geo-USA)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIODISNEY_IHEART.m3u8
+#EXTINF:-1 tvg-name="Family Top 40 Countdown"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="629"group-title="📻 iHeart Radio",Family Top 40 Countdown
+https://stream.revma.ihrhls.com/zc7013/hls.m3u8
+#EXTINF:-1 tvg-name="Kids Hits"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="630"group-title="📻 iHeart Radio",Kids Hits
+https://stream.revma.ihrhls.com/zc7223/hls.m3u8
+#EXTINF:-1 tvg-name="Build-A-Bear Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="631"group-title="📻 iHeart Radio",Build-A-Bear Radio
+https://stream.revma.ihrhls.com/zc8430/hls.m3u8
+#EXTINF:-1 tvg-name="Kids Club Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="632"group-title="📻 iHeart Radio",Kids Club Radio
+https://stream.revma.ihrhls.com/zc6551/hls.m3u8
+#EXTINF:-1 tvg-name="Country Family"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="633"group-title="📻 iHeart Radio",Country Family
+https://stream.revma.ihrhls.com/zc7014/hls.m3u8
+#EXTINF:-1 tvg-name="Disney Country (Geo-USA)"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="634"group-title="📻 iHeart Radio",Disney Country (Geo-USA)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RDCOUNTRYAAC64.m3u8
+#EXTINF:-1 tvg-name="Lullabies Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="635"group-title="📻 iHeart Radio",Lullabies Radio
+https://stream.revma.ihrhls.com/zc7249/hls.m3u8
+#EXTINF:-1 tvg-name="Read2Know Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="636"group-title="📻 iHeart Radio",Read2Know Radio
+https://stream.revma.ihrhls.com/zc7101/hls.m3u8
+#EXTINF:-1 tvg-name="Maginate Radio"tvg-id="Radio.Channel.(RADIO).ca"tvg-logo="https://cdn-profiles.tunein.com/c100005513/images/logod.jpg"tvg-chno="637"group-title="📻 iHeart Radio",Maginate Radio
+https://stream.revma.ihrhls.com/zc8523/hls.m3u8
+#EXTINF:-1 tvg-name="CFNJ 99.1 & 88.9 Lanaudière" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://cfnj.net/wp-content/uploads/2022/10/Logo-header-CFNJ-2022.png" tvg-chno="159" group-title="📻 Radio Québécoise",CFNJ 99.1 & 88.9 Lanaudière
+https://stream.statsradio.com:8104/stream
+#EXTINF:-1 tvg-name="Rouge FM Amqui 99.9" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://i.imgur.com/6GPUZmB.png" tvg-chno="150" group-title="📻 Radio Québécoise",Rouge FM Amqui 99.9
+https://playerservices.streamtheworld.com/api/livestream-redirect/CFVMFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Rouge FM Mauricie 94.7" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://i.imgur.com/D65EJMR.png" tvg-chno="149" group-title="📻 Radio Québécoise",Rouge FM Mauricie 94.7
+https://playerservices.streamtheworld.com/api/livestream-redirect/CHEYFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Rouge FM Saguenay 96.9" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://i.imgur.com/hqgw3Iu.png" tvg-chno="148" group-title="📻 Radio Québécoise",Rouge FM Saguenay 96.9
+https://playerservices.streamtheworld.com/api/livestream-redirect/CFIXFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Rouge FM Gatineau 94.9" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://cdn-profiles.tunein.com/s12316/images/logod.png" tvg-chno="147" group-title="📻 Radio Québécoise",Rouge FM Gatineau 94.9
+https://playerservices.streamtheworld.com/api/livestream-redirect/CIMFFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Rouge FM Quebec 107.5" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://i.imgur.com/7HmxwEj.png" tvg-chno="146" group-title="📻 Radio Québécoise",Rouge FM Quebec 107.5
+https://playerservices.streamtheworld.com/api/livestream-redirect/CITFFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Rouge FM Montreal 107.3" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://i.imgur.com/Iz59VNG.png" tvg-chno="145" group-title="📻 Radio Québécoise",Rouge FM Montreal 107.3
+https://playerservices.streamtheworld.com/api/livestream-redirect/CITEFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Énergie Magog-Sherbrooke 106.1-106.9" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://i.imgur.com/LgKt9B4.png" tvg-chno="139" group-title="📻 Radio Québécoise",Énergie Magog-Sherbrooke 106.1-106.9
+https://playerservices.streamtheworld.com/api/livestream-redirect/CIMOFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Énergie Trois-Rivières 102.3" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://cdn.onlineradiobox.com/img/l/0/11730.v11.png" tvg-chno="133" group-title="📻 Radio Québécoise",Énergie Trois-Rivières 102.3
+https://playerservices.streamtheworld.com/api/livestream-redirect/CIGBFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Énergie Saguenay 94.5" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://cdn-profiles.tunein.com/s7724/images/logod.png?t=160441" tvg-chno="132" group-title="📻 Radio Québécoise",Énergie Saguenay 94.5
+https://playerservices.streamtheworld.com/api/livestream-redirect/CJABFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Énergie Quebec 98.9" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://i.imgur.com/QFY9hWE.png" tvg-chno="131" group-title="📻 Radio Québécoise",Énergie Quebec 98.9
+https://playerservices.streamtheworld.com/api/livestream-redirect/CHIKFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Énergie Montreal 94.3" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://i.imgur.com/rgCQgKo.png" tvg-chno="130" group-title="📻 Radio Québécoise",Énergie Montreal 94.3
+https://playerservices.streamtheworld.com/api/livestream-redirect/CKMFFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Rythme FM 93.7 - 98.1 Estrie" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://cdn-profiles.tunein.com/s113507/images/logod.jpg" tvg-chno="127" group-title="📻 Radio Québécoise",Rythme FM 93.7 - 98.1 Estrie
+https://playerservices.streamtheworld.com/api/livestream-redirect/CFGEFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Rythme FM 100.1 Mauricie" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://cdn-profiles.tunein.com/s113509/images/logod.jpg" tvg-chno="126" group-title="📻 Radio Québécoise",Rythme FM 100.1 Mauricie
+https://playerservices.streamtheworld.com/api/livestream-redirect/CJEBFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Rythme FM 98.3 Saguenay" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://cdn-profiles.tunein.com/s7749/images/logod.jpg" tvg-chno="125" group-title="📻 Radio Québécoise",Rythme FM 98.3 Saguenay
+https://playerservices.streamtheworld.com/api/livestream-redirect/CILMFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Rythme FM 102,9 Québec" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://cdn-profiles.tunein.com/s2776/images/logod.jpg" tvg-chno="124" group-title="📻 Radio Québécoise",Rythme FM 102.9 Québec
+https://playerservices.streamtheworld.com/api/livestream-redirect/CFOMFMAAC_SC.aac
+#EXTINF:-1 tvg-name="Rythme FM 105,7 Montréal" tvg-id="Radio.Channel.(RADIO).ca" tvg-logo="https://cdn-profiles.tunein.com/s31119/images/logod.jpg" tvg-chno="123" group-title="📻 Radio Québécoise",Rythme FM 105.7 Montréal
+https://playerservices.streamtheworld.com/api/livestream-redirect/CFGLFMAAC_SC.aac
